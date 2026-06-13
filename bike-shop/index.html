@@ -1,0 +1,1064 @@
+<!DOCTYPE html>
+<html lang="mr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1.0,maximum-scale=5.0,user-scalable=yes">
+    <title>The Motor Hub - Genuine Auto Spare Parts Store | Donadkar Spare Parts</title>
+
+    <!-- SEO Meta Tags -->
+    <meta name="description" content="Donadkar Spare Parts - Genuine auto & bike spare parts in Gangalwadi, Brahmapuri. 25+ years experience. बाईक स्पेअर पार्ट्स, सर्व्हिसिंग, रिपेअरिंग.">
+    <meta name="keywords" content="spare parts, bike parts, car parts, Brahmapuri, Gangalwadi, बाईक स्पेअर पार्ट्स, मोटरसायकल दुरुस्ती, Donadkar">
+    <meta name="author" content="Donadkar Spare Parts">
+    <meta name="theme-color" content="#1a1a1a">
+
+    <!-- Open Graph -->
+    <meta property="og:title" content="The Motor Hub - Genuine Auto Spare Parts">
+    <meta property="og:description" content="100% Original bike & car parts at best prices in Gangalwadi">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="mr_IN">
+     <link rel="icon" type="image/png" href="bike.png">
+
+    <!-- Structured Data -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "AutoPartsStore",
+        "name": "Donadkar Spare Parts",
+        "alternateName": "The Motor Hub",
+        "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "At Gangalwadi, Near Kokan Gramin Bank",
+            "addressLocality": "Brahmapuri",
+            "addressRegion": "Maharashtra",
+            "postalCode": "441206",
+            "addressCountry": "IN"
+        },
+        "telephone": "+918459838812",
+        "email": "",
+        "openingHours": "Mo-Su 07:30-20:30",
+        "description": "Genuine auto and bike spare parts store with 25+ years experience in Gangalwadi, Brahmapuri.",
+        "priceRange": "₹₹",
+        "image": "https://cdn-icons-png.flaticon.com/512/733/733585.png"
+    }
+    </script>
+
+    <style>
+        /* ===== RESET & BASE ===== */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            --primary: #ff6b35;
+            --primary-dk: #ff5722;
+            --dark: #2c3e50;
+            --darker: #1a1a1a;
+            --green: #4CAF50;
+            --whatsapp: #25d366;
+            --light-bg: #f9f9f9;
+            --text: #333;
+            --text-light: #666;
+            --border-radius: 12px;
+            --shadow: 0 4px 12px rgba(0,0,0,0.08);
+            --shadow-hover: 0 12px 28px rgba(0,0,0,0.15);
+            --transition: 0.3s ease;
+            --font-main: Arial, Helvetica, sans-serif;
+        }
+
+        html {
+            scroll-behavior: smooth;
+            -webkit-tap-highlight-color: transparent;
+            font-size: 16px;
+        }
+
+        body {
+            font-family: var(--font-main);
+            line-height: 1.6;
+            color: var(--text);
+            background: #fff;
+            overscroll-behavior: none;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 16px;
+        }
+
+        h2 {
+            text-align: center;
+            font-size: clamp(1.6rem, 5vw, 2.5rem);
+            margin-bottom: 40px;
+            color: var(--dark);
+            position: relative;
+            padding-bottom: 12px;
+        }
+
+        h2::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 60px;
+            height: 3px;
+            background: var(--primary);
+            border-radius: 2px;
+        }
+
+        /* ===== HEADER ===== */
+        header {
+            background: linear-gradient(135deg, var(--darker), var(--dark));
+            color: white;
+            padding: 0.7rem 0;
+            position: fixed;
+            width: 100%;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 2px 16px rgba(0,0,0,0.35);
+            transition: background 0.3s, padding 0.3s;
+        }
+
+        header.scrolled {
+            padding: 0.4rem 0;
+            background: rgba(26, 26, 26, 0.98);
+        }
+
+        .header-content {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 0 16px;
+            gap: 10px;
+        }
+
+        .logo {
+            font-size: clamp(1rem, 3.5vw, 1.6rem);
+            font-weight: bold;
+            color: var(--primary);
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+            white-space: nowrap;
+            flex-shrink: 0;
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            gap: clamp(0.6rem, 2vw, 1.8rem);
+            flex-wrap: wrap;
+            justify-content: flex-end;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-weight: 500;
+            font-size: clamp(0.8rem, 2vw, 1rem);
+            transition: color 0.3s;
+            padding: 6px 8px;
+            border-radius: 6px;
+            position: relative;
+            white-space: nowrap;
+        }
+
+        nav a::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 50%;
+            transform: translateX(-50%) scaleX(0);
+            width: 70%;
+            height: 2px;
+            background: var(--primary);
+            transition: transform 0.3s;
+        }
+
+        nav a:hover::after,
+        nav a.active::after {
+            transform: translateX(-50%) scaleX(1);
+        }
+
+        nav a:hover,
+        nav a.active {
+            color: var(--primary);
+        }
+
+        /* ===== HERO ===== */
+        .hero {
+            margin-top: 70px;
+            background: linear-gradient(135deg, rgba(0,0,0,0.65), rgba(0,0,0,0.5)),
+                        linear-gradient(135deg, #1a1a1a 0%, #2c3e50 50%, #1a1a1a 100%);
+            color: white;
+            text-align: center;
+            padding: clamp(60px, 12vw, 130px) 16px;
+            min-height: 70vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .hero h1 {
+            font-size: clamp(2rem, 7vw, 3.8rem);
+            margin-bottom: 0.8rem;
+            text-shadow: 2px 2px 8px rgba(0,0,0,0.8);
+            letter-spacing: 2px;
+            line-height: 1.2;
+        }
+
+        .hero .tagline {
+            font-size: clamp(1rem, 3.5vw, 1.6rem);
+            margin-bottom: 0.8rem;
+            opacity: 0.95;
+        }
+
+        .hero .badges {
+            font-size: clamp(0.85rem, 2.5vw, 1.1rem);
+            margin-bottom: 2rem;
+            opacity: 0.9;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 8px 16px;
+        }
+
+        .cta-buttons {
+            display: flex;
+            gap: 16px;
+            justify-content: center;
+            flex-wrap: wrap;
+            width: 100%;
+            max-width: 500px;
+        }
+
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+            padding: 14px 28px;
+            background: var(--primary);
+            color: white;
+            text-decoration: none;
+            border-radius: 50px;
+            font-weight: bold;
+            font-size: clamp(0.9rem, 2.5vw, 1.05rem);
+            transition: all 0.3s;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+            border: none;
+            cursor: pointer;
+            min-height: 52px;
+            flex: 1 1 auto;
+            text-align: center;
+        }
+
+        .btn:hover,
+        .btn:focus-visible {
+            background: var(--primary-dk);
+            transform: translateY(-2px);
+            box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+        }
+
+        .btn:active {
+            transform: translateY(0);
+        }
+
+        .btn-secondary {
+            background: var(--whatsapp);
+        }
+
+        .btn-secondary:hover,
+        .btn-secondary:focus-visible {
+            background: #1da851;
+        }
+
+        /* ===== FEATURES ===== */
+        .features {
+            padding: clamp(50px, 8vw, 80px) 16px;
+            background: var(--light-bg);
+        }
+
+        .features-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(min(250px, 100%), 1fr));
+            gap: 24px;
+        }
+
+        .feature-card {
+            background: white;
+            padding: clamp(24px, 4vw, 35px) clamp(20px, 3vw, 30px);
+            border-radius: var(--border-radius);
+            text-align: center;
+            box-shadow: var(--shadow);
+            transition: transform 0.3s, box-shadow 0.3s;
+            will-change: transform;
+            touch-action: manipulation;
+        }
+
+        .feature-card:hover {
+            transform: translateY(-6px);
+            box-shadow: var(--shadow-hover);
+        }
+
+        .feature-icon {
+            font-size: clamp(2.2rem, 6vw, 3.2rem);
+            margin-bottom: 16px;
+            display: block;
+        }
+
+        .feature-card h3 {
+            font-size: clamp(1.1rem, 3vw, 1.35rem);
+            margin-bottom: 10px;
+            color: var(--dark);
+        }
+
+        .feature-card p {
+            font-size: 0.95rem;
+            color: var(--text-light);
+        }
+
+        /* ===== PRODUCTS ===== */
+        .products {
+            padding: clamp(50px, 8vw, 80px) 16px;
+            background: white;
+        }
+
+        .product-categories {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(min(150px, 100%), 1fr));
+            gap: 16px;
+        }
+
+        .category-card {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: clamp(24px, 4vw, 35px) clamp(16px, 2.5vw, 24px);
+            border-radius: var(--border-radius);
+            text-align: center;
+            cursor: pointer;
+            transition: transform 0.3s, box-shadow 0.3s;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+            touch-action: manipulation;
+            user-select: none;
+            -webkit-user-select: none;
+        }
+
+        .category-card:nth-child(2) { background: linear-gradient(135deg, #f093fb, #f5576c); }
+        .category-card:nth-child(3) { background: linear-gradient(135deg, #4facfe, #00f2fe); }
+        .category-card:nth-child(4) { background: linear-gradient(135deg, #43e97b, #38f9d7); }
+        .category-card:nth-child(5) { background: linear-gradient(135deg, #fa709a, #fee140); }
+        .category-card:nth-child(6) { background: linear-gradient(135deg, #a18cd1, #fbc2eb); }
+
+        .category-card:hover {
+            transform: scale(1.05);
+            box-shadow: 0 10px 24px rgba(0,0,0,0.18);
+        }
+
+        .category-card:active {
+            transform: scale(0.97);
+        }
+
+        .category-card h3 {
+            font-size: clamp(1rem, 2.8vw, 1.2rem);
+            margin-bottom: 6px;
+        }
+
+        .category-card p {
+            font-size: 0.85rem;
+            opacity: 0.9;
+        }
+
+        /* ===== SERVICES ===== */
+        .services {
+            padding: clamp(50px, 8vw, 80px) 16px;
+            background: #f0f0f0;
+        }
+
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(min(280px, 100%), 1fr));
+            gap: 18px;
+        }
+
+        .service-item {
+            background: white;
+            padding: clamp(18px, 3vw, 24px) clamp(16px, 2.5vw, 22px);
+            border-radius: 10px;
+            border-left: 5px solid var(--primary);
+            transition: transform 0.2s, box-shadow 0.2s;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.04);
+            touch-action: manipulation;
+        }
+
+        .service-item:hover {
+            transform: translateX(4px);
+            box-shadow: var(--shadow);
+        }
+
+        .service-item:active {
+            transform: translateX(2px);
+        }
+
+        .service-item h3 {
+            font-size: clamp(0.95rem, 2.5vw, 1.1rem);
+            color: var(--dark);
+            margin-bottom: 6px;
+        }
+
+        .service-item p {
+            color: var(--text-light);
+            font-size: 0.9rem;
+            line-height: 1.5;
+        }
+
+        /* ===== ABOUT ===== */
+        .about {
+            padding: clamp(40px, 7vw, 60px) 16px;
+            background: white;
+            text-align: center;
+        }
+
+        .about p {
+            max-width: 700px;
+            margin: 0 auto;
+            font-size: clamp(0.95rem, 2.5vw, 1.1rem);
+            color: #555;
+            line-height: 1.8;
+            padding: 0 8px;
+        }
+
+        /* ===== CONTACT ===== */
+        .contact {
+            padding: clamp(50px, 8vw, 80px) 16px;
+            background: var(--dark);
+            color: white;
+        }
+
+        .contact > .container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(min(260px, 100%), 1fr));
+            gap: 32px;
+        }
+
+        .contact-box h3 {
+            color: var(--primary);
+            margin-bottom: 16px;
+            font-size: clamp(1.1rem, 3vw, 1.3rem);
+        }
+
+        .contact-box p {
+            margin-bottom: 8px;
+            line-height: 1.7;
+            font-size: 0.95rem;
+        }
+
+        .contact-box a {
+            color: var(--whatsapp);
+            text-decoration: none;
+            font-size: 1rem;
+            transition: opacity 0.2s;
+            word-break: break-all;
+        }
+
+        .contact-box a:hover {
+            opacity: 0.8;
+        }
+
+        .contact-box iframe {
+            width: 100%;
+            height: 240px;
+            border: none;
+            border-radius: 10px;
+            margin-top: 8px;
+            background: #e0e0e0;
+        }
+
+        .highlight {
+            color: var(--primary);
+            margin-top: 8px;
+            display: block;
+            font-weight: 500;
+        }
+
+        .contact-phone {
+            color: white !important;
+            font-size: 1.05rem !important;
+        }
+
+       
+
+        /* ===== SCROLL TO TOP ===== */
+        .scroll-top {
+            position: fixed;
+            bottom: 90px;
+            right: 20px;
+            width: 44px;
+            height: 44px;
+            background: var(--primary);
+            color: white;
+            border: none;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.4rem;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.25);
+            z-index: 9998;
+            cursor: pointer;
+            opacity: 0;
+            visibility: hidden;
+            transition: opacity 0.3s, visibility 0.3s, transform 0.2s;
+            touch-action: manipulation;
+        }
+
+        .scroll-top.visible {
+            opacity: 1;
+            visibility: visible;
+        }
+
+        .scroll-top:hover {
+            transform: translateY(-3px);
+        }
+
+        .scroll-top:active {
+            transform: translateY(0);
+        }
+
+        /* ===== FOOTER ===== */
+        footer {
+            background: var(--darker);
+            color: #bbb;
+            text-align: center;
+            padding: 20px 16px;
+            font-size: 0.9rem;
+        }
+
+        footer p { margin-bottom: 4px; }
+
+        footer .footer-highlight {
+            color: var(--primary);
+            font-weight: bold;
+            margin-top: 6px;
+            font-size: 0.95rem;
+        }
+
+        /* ===== FADE-IN ANIMATION ===== */
+        .fade-in {
+            opacity: 0;
+            transform: translateY(24px);
+            transition: opacity 0.5s ease, transform 0.5s ease;
+        }
+
+        .fade-in.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* ===== RESPONSIVE ===== */
+        @media (max-width: 600px) {
+            .header-content {
+                flex-direction: column;
+                gap: 6px;
+                padding: 0 12px;
+            }
+
+            nav ul {
+                justify-content: center;
+                gap: 4px;
+            }
+
+            nav a {
+                font-size: 0.8rem;
+                padding: 4px 6px;
+            }
+
+            .logo {
+                font-size: 1.1rem;
+            }
+
+            .hero {
+                margin-top: 62px;
+                padding: 50px 12px;
+                min-height: 60vh;
+            }
+
+            .hero h1 {
+                font-size: 1.8rem;
+            }
+
+            .hero .tagline {
+                font-size: 0.95rem;
+            }
+
+            .hero .badges {
+                font-size: 0.8rem;
+                gap: 4px 10px;
+            }
+
+            .btn {
+                padding: 12px 20px;
+                font-size: 0.9rem;
+                min-height: 46px;
+                width: 100%;
+            }
+
+            .cta-buttons {
+                flex-direction: column;
+                gap: 12px;
+            }
+
+            h2 {
+                font-size: 1.4rem;
+                margin-bottom: 28px;
+            }
+
+            .features-grid,
+            .product-categories,
+            .services-grid,
+            .contact > .container {
+                grid-template-columns: 1fr;
+                gap: 14px;
+            }
+
+            .category-card {
+                padding: 20px 16px;
+            }
+
+            .service-item {
+                padding: 16px;
+            }
+
+            .service-item h3 {
+                font-size: 0.95rem;
+            }
+
+            .contact-box iframe {
+                height: 200px;
+            }
+
+            .whatsapp-float {
+                width: 52px;
+                height: 52px;
+                bottom: 16px;
+                right: 16px;
+            }
+
+            .whatsapp-float img {
+                width: 28px;
+                height: 28px;
+            }
+
+            .scroll-top {
+                bottom: 78px;
+                right: 16px;
+                width: 40px;
+                height: 40px;
+                font-size: 1.2rem;
+            }
+        }
+
+        @media (min-width: 601px) and (max-width: 900px) {
+            .hero h1 {
+                font-size: 2.6rem;
+            }
+
+            .features-grid,
+            .product-categories {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .services-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .contact > .container {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        @media (min-width: 901px) {
+            .features-grid {
+                grid-template-columns: repeat(4, 1fr);
+            }
+
+            .product-categories {
+                grid-template-columns: repeat(3, 1fr);
+            }
+        }
+
+        /* ===== ACCESSIBILITY ===== */
+        @media (prefers-reduced-motion: reduce) {
+            *,
+            *::before,
+            *::after {
+                animation-duration: 0.01ms !important;
+                animation-iteration-count: 1 !important;
+                transition-duration: 0.01ms !important;
+                scroll-behavior: auto !important;
+            }
+        }
+
+        :focus-visible {
+            outline: 3px solid var(--primary);
+            outline-offset: 2px;
+        }
+
+        /* ===== PRINT STYLES ===== */
+        @media print {
+            header,
+            .whatsapp-float,
+            .scroll-top {
+                display: none !important;
+            }
+            .hero {
+                margin-top: 0;
+                padding: 40px 16px;
+                min-height: auto;
+            }
+            body {
+                color: #000;
+                background: #fff;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- ===== HEADER ===== -->
+    <header id="header">
+        <div class="header-content">
+            <div class="logo">🔧 DONADKAR SPARE PARTS</div>
+            <nav aria-label="मुख्य मेनू">
+                <ul>
+                    <li><a href="#home" class="active">Home</a></li>
+                    <li><a href="#products">Products</a></li>
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- ===== HERO ===== -->
+    <section class="hero" id="home">
+        <h1>THE MOTOR HUB</h1>
+        <p class="tagline">तुमच्या सर्व गाड्यांसाठी जेन्युइन स्पेअर पार्ट्स</p>
+        <p class="badges">
+            <span>✅ ओरिजिनल पार्ट्स</span>
+            <span>💰 बेस्ट प्राइस</span>
+            
+        </p>
+        <div class="cta-buttons">
+            <a href="tel:+918459838812" class="btn" aria-label="फोन करा 84598 38812">
+                📞 Call: 84598 38812
+            </a>
+            <a href="https://wa.me/918459838812?text=Hello%20Donadkar%20Spare%20Parts,%20I%20need%20spare%20parts."
+               class="btn btn-secondary"
+               target="_blank"
+               rel="noopener noreferrer"
+               aria-label="WhatsApp वर मेसेज करा">
+                💬 WhatsApp Us
+            </a>
+        </div>
+    </section>
+
+    <!-- ===== FEATURES ===== -->
+    <section class="features" id="features">
+        <div class="container">
+            <h2>आम्ही का निवडावे?</h2>
+            <div class="features-grid">
+                <div class="feature-card fade-in">
+                    <span class="feature-icon">✅</span>
+                    <h3>जेन्युइन पार्ट्स</h3>
+                    <p>100% ओरिजिनल आणि गॅरंटीसह पार्ट्स मिळतात</p>
+                </div>
+                <div class="feature-card fade-in">
+                    <span class="feature-icon">💰</span>
+                    <h3>बेस्ट प्राइस</h3>
+                    <p>मेकॅनिक्ससाठी स्पेशल डिस्काउंट उपलब्ध</p>
+                </div>
+                <div class="feature-card fade-in">
+                    <span class="feature-icon">🔧</span>
+                    <h3>एक्सपर्ट सल्ला</h3>
+                    <p> अनुभव असलेले तज्ज्ञ सदैव तत्पर</p>
+                </div>
+                <div class="feature-card fade-in">
+                    <span class="feature-icon">🚀</span>
+                    <h3>जलद सेवा</h3>
+                   
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== PRODUCTS ===== -->
+    <section class="products" id="products">
+        <div class="container">
+            <h2>आमचे प्रोडक्ट्स</h2>
+            <div class="product-categories">
+                <div class="category-card fade-in">
+                    <h3>🚗 Tractors Parts</h3>
+                    <p>सर्व कारसाठी</p>
+                </div>
+                <div class="category-card fade-in">
+                    <h3>🏍️ Bike Parts</h3>
+                    <p>सर्व बाईकसाठी</p>
+                </div>
+                <div class="category-card fade-in">
+                    <h3>⚙️ Engine Parts</h3>
+                    <p>इंजिन स्पेअर्स</p>
+                </div>
+                <div class="category-card fade-in">
+                    <h3>🔋 Electrical</h3>
+                    <p>बॅटरी, लाईट्स</p>
+                </div>
+                <div class="category-card fade-in">
+                    <h3>🛞 Body Parts</h3>
+                    <p>बंपर, मिरर</p>
+                </div>
+                <div class="category-card fade-in">
+                    <h3>🛢️ Oils & Fluids</h3>
+                    <p>इंजिन ऑइल</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== SERVICES ===== -->
+    <section class="services" id="services">
+        <div class="container">
+            <h2>आमच्या सेवा</h2>
+            <div class="services-grid">
+
+                <!-- New Marathi Service Items (as requested) -->
+                <div class="service-item fade-in">
+                    <h3>🏍️ संपूर्ण बाईक रिपेअरिंग</h3>
+                    <p>सर्व प्रकारच्या बाईकची दुरुस्ती व सर्व्हिसिंग</p>
+                </div>
+                <div class="service-item fade-in">
+                    <h3>🔧 इंजिन रिपेअर</h3>
+                    <p>इंजिन ओव्हरहॉलिंग, ट्युनिंग व दुरुस्ती</p>
+                </div>
+                <div class="service-item fade-in">
+                    <h3>🛢️ ऑइल चेंज</h3>
+                    <p>इंजिन ऑइल व फिल्टर बदलणे</p>
+                </div>
+                <div class="service-item fade-in">
+                    <h3>🛞 टायर व ट्यूब सेवा</h3>
+                    <p>टायर बदलणे, पंक्चर काढणे</p>
+                </div>
+                <div class="service-item fade-in">
+                    <h3>⚡ इलेक्ट्रिकल वर्क</h3>
+                    <p>बॅटरी, लाईट, वायरिंग व सेल्फ स्टार्ट दुरुस्ती</p>
+                </div>
+                <div class="service-item fade-in">
+                    <h3>🔩 ब्रेक व क्लच सर्व्हिस</h3>
+                    <p>ब्रेक शू, डिस्क ब्रेक, क्लच प्लेट बदलणे</p>
+                </div>
+                <div class="service-item fade-in">
+                    <h3>⛓️ चेन स्प्रॉकेट बदलणे</h3>
+                    <p>चेन सेट, स्प्रॉकेट व संबंधित कामे</p>
+                </div>
+                <div class="service-item fade-in">
+                    <h3>🧰 सर्व स्पेअर पार्ट्स उपलब्ध</h3>
+                    <p>Hero, Honda, TVS, Bajaj, Suzuki व इतर सर्व बाईकचे पार्ट्स</p>
+                </div>
+
+                <!-- Existing service items (also kept) -->
+                <div class="service-item fade-in">
+                    <h3>🔧 फिटिंग सर्व्हिस</h3>
+                    <p>बॅटरी, वायपर ब्लेड्स दुकानातच बसवून देतो</p>
+                </div>
+                <div class="service-item fade-in">
+                    <h3>🔍 पार्ट सोर्सिंग</h3>
+                    <p>दुर्मिळ पार्ट्स शोधून देतो</p>
+                </div>
+                <div class="service-item fade-in">
+                    <h3>♻️ एक्सचेंज ऑफर</h3>
+                    <p>जुने पार्ट देऊन नवीनवर डिस्काउंट मिळवा</p>
+                </div>
+                <div class="service-item fade-in">
+                    <h3>📞 24/7 सपोर्ट</h3>
+                    <p>इमर्जन्सी पार्ट्ससाठी कधीही फोन करा</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== ABOUT ===== -->
+    <section class="about" id="about">
+        <div class="container">
+            <h2>About Us</h2>
+            <p>
+                Donadkar Spare Parts has been serving Gangalwadi and surrounding areas.
+                We provide 100% genuine bike and car spare parts with expert servicing,
+                quality workmanship, and affordable prices. Your trust is our greatest reward.
+            </p>
+        </div>
+    </section>
+
+    <!-- ===== CONTACT ===== -->
+    <section class="contact" id="contact">
+        <div class="container">
+
+            <div class="contact-box fade-in">
+                <h3>📍 पत्ता</h3>
+                <p>The Donadkar Spare Parts Hub</p>
+                <p>At Gangalwadi, Ta. Brahmapuri</p>
+                <p>Near Kokan Gramin Bank</p>
+                <p>Dist. Chandrapur - 441206</p>
+            </div>
+
+            <div class="contact-box fade-in">
+                <h3>⏰ कामाच्या वेळा</h3>
+                <p>📅 सोमवार - रविवार</p>
+                <p>🕗 सकाळी 7:30 - रात्री 8:30 PM</p>
+                <span class="highlight">⚡ इमर्जन्सीसाठी 24/7 उपलब्ध</span>
+            </div>
+
+            <div class="contact-box fade-in">
+                <h3>📞 संपर्क</h3>
+                <p>📱 <a href="tel:+918459838812" class="contact-phone">Yash 84598 38812</a></p>
+                <p>📱 <a href="tel:+919322476769" class="contact-phone">Jay 93224 76769</a></p>
+                <p style="margin-top: 12px;">
+                    <a href="https://wa.me/918459838812?text=Hello%20Donadkar%20Spare%20Parts"
+                       target="_blank"
+                       rel="noopener noreferrer">
+                        💬 WhatsApp वर मेसेज करा
+                    </a>
+                </p>
+            </div>
+
+            <div class="contact-box fade-in">
+                <h3>🗺️ आमचे लोकेशन</h3>
+                <iframe
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3737.557366286125!2d79.91443507501145!3d20.483365506287846!2m3!1f0!2f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3a2c936691d7a853%3A0xbd69a9fb5f9715bc!2sDonadkar%20Auto%20Spare%20Parts!5e0!3m2!1sen!2sin!4v1781006599198!5m2!1sen!2sin"
+                    title="Donadkar Spare Parts Location"
+                    allowfullscreen
+                    loading="lazy"
+                    referrerpolicy="no-referrer-when-downgrade">
+                </iframe>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- ===== FOOTER ===== -->
+    <footer>
+        <p>&copy; 2024 The Motor Hub – Donadkar Spare Parts. All Rights Reserved.</p>
+        <p class="footer-highlight">Genuine Parts • Expert Service • Your Trust, Our Pride</p>
+    </footer>
+
+
+
+    <!-- ===== SCROLL TO TOP ===== -->
+    <button class="scroll-top" id="scrollTopBtn" aria-label="वर जा">
+        ↑
+    </button>
+
+    <!-- ===== JAVASCRIPT ===== -->
+    <script>
+        // ===== ACTIVE NAV LINK ON SCROLL =====
+        const sections = document.querySelectorAll('section[id]');
+        const navLinks = document.querySelectorAll('nav a');
+
+        function setActiveNav() {
+            let current = '';
+            const scrollY = window.scrollY + 120;
+            sections.forEach(section => {
+                const sectionTop = section.offsetTop;
+                const sectionHeight = section.offsetHeight;
+                if (scrollY >= sectionTop && scrollY < sectionTop + sectionHeight) {
+                    current = section.getAttribute('id');
+                }
+            });
+            navLinks.forEach(link => {
+                link.classList.toggle('active', link.getAttribute('href') === '#' + current);
+            });
+        }
+
+        // ===== HEADER SCROLL EFFECT =====
+        function handleHeaderScroll() {
+            const header = document.getElementById('header');
+            if (window.scrollY > 60) {
+                header.classList.add('scrolled');
+            } else {
+                header.classList.remove('scrolled');
+            }
+        }
+
+        // ===== SCROLL TO TOP BUTTON =====
+        const scrollTopBtn = document.getElementById('scrollTopBtn');
+
+        function toggleScrollTop() {
+            scrollTopBtn.classList.toggle('visible', window.scrollY > 400);
+        }
+
+        scrollTopBtn.addEventListener('click', () => {
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        });
+
+        // ===== FADE-IN ON SCROLL (IntersectionObserver) =====
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                    observer.unobserve(entry.target); // one time only
+                }
+            });
+        }, { threshold: 0.1, rootMargin: '0px 0px -40px 0px' });
+
+        document.querySelectorAll('.fade-in').forEach(el => observer.observe(el));
+
+        // ===== COMBINED SCROLL EVENTS =====
+        let ticking = false;
+        window.addEventListener('scroll', () => {
+            if (!ticking) {
+                window.requestAnimationFrame(() => {
+                    setActiveNav();
+                    handleHeaderScroll();
+                    toggleScrollTop();
+                    ticking = false;
+                });
+                ticking = true;
+            }
+        });
+
+        // ===== INITIAL STATE =====
+        setActiveNav();
+        handleHeaderScroll();
+        toggleScrollTop();
+
+        // ===== SMOOTH SCROLL FOR ANCHOR LINKS =====
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                const targetId = this.getAttribute('href');
+                if (targetId === '#') return;
+                const target = document.querySelector(targetId);
+                if (target) {
+                    e.preventDefault();
+                    const headerHeight = document.getElementById('header').offsetHeight;
+                    const targetPosition = target.getBoundingClientRect().top + window.scrollY - headerHeight - 10;
+                    window.scrollTo({ top: targetPosition, behavior: 'smooth' });
+                }
+            });
+        });
+
+        // ===== REDUCED MOTION PREFERENCE =====
+        const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
+        if (prefersReducedMotion.matches) {
+            document.querySelectorAll('.fade-in').forEach(el => {
+                el.style.opacity = '1';
+                el.style.transform = 'none';
+            });
+        }
+    </script>
+
+</body>
+</html>
